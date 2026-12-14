@@ -1,0 +1,19 @@
+# 构建产物
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 临时预览图
+src/_preview*.png
+
+# 绝对不能提交：含 token 的账号数据库
+accounts.json
+accounts.json.*
+*.bak-*
