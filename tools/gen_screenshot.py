@@ -73,17 +73,18 @@ def main() -> None:
 
     app.setStyleSheet(gui.QSS)
     win = gui.MainWindow()
-    win.resize(1000, 700)
+    win.resize(int(os.environ.get("WB_W", "1060")), int(os.environ.get("WB_H", "792")))
     win.show()
-    win.table.selectRow(1)
+    if len(win.cards) > 1:
+        win._select(win.cards[1].acc)
     win._append_log("已保存当前登录账号：「设计部-小林」（国内版）")
-    win._append_log("» 校验通过")
+    win._append_log("» 校验通过：存储联接正常，本地会话已共享")
     for _ in range(5):
         app.processEvents()
 
     out_dir = os.path.join(os.path.dirname(SRC), "docs")
     os.makedirs(out_dir, exist_ok=True)
-    out = os.path.join(out_dir, "screenshot.png")
+    out = os.path.join(out_dir, os.environ.get("WB_OUT", "screenshot.png"))
     win.grab().save(out)
     print("wrote", out, os.path.getsize(out), "bytes")
 

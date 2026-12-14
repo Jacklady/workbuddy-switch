@@ -30,40 +30,41 @@ import installer
 
 QSS = """
 * { font-family: "Microsoft YaHei UI","Segoe UI",sans-serif; font-size: 13px; }
-#root { background: #16181d; }
-#title { font-size: 19px; font-weight: 600; color: #f2f4f8; }
-#sub { color: #7d8592; font-size: 12px; }
-QLabel { color: #c7ccd6; }
-#sectionTitle { color: #8b94a3; font-size: 12px; font-weight: 600; }
+#root { background: #0f1115; }
+#title { font-size: 19px; font-weight: 600; color: #f4f7fc; }
+#sub { color: #78829a; font-size: 12px; }
+QLabel { color: #d8dfea; }
+#sectionTitle { color: #8b95a8; font-size: 12px; font-weight: 600; }
 QLineEdit {
-    background: #1e222a; border: 1px solid #2f343e; border-radius: 7px;
-    padding: 7px 10px; color: #dfe4ec; selection-background-color: #3b6fe0;
+    background: #161b24; border: 1px solid #232b38; border-radius: 7px;
+    padding: 7px 10px; color: #d8dfea; selection-background-color: #4f92ff;
 }
-QLineEdit:focus { border-color: #3b6fe0; }
-QCheckBox { color: #c7ccd6; spacing: 8px; }
+QLineEdit:focus { border-color: #4f92ff; }
+QCheckBox { color: #d8dfea; spacing: 8px; }
 QCheckBox::indicator {
     width: 16px; height: 16px; border-radius: 4px;
-    border: 1px solid #3f475a; background: #1e222a;
+    border: 1px solid #38445a; background: #161b24;
 }
-QCheckBox::indicator:checked { background: #3b6fe0; border-color: #4a7ce8; }
+QCheckBox::indicator:checked { background: #4f92ff; border-color: #6ba1ff; }
 QPushButton {
-    background: #262b34; color: #dfe4ec; border: 1px solid #333946;
+    background: #1b212b; color: #d8dfea; border: 1px solid #28313e;
     border-radius: 7px; padding: 8px 16px; font-weight: 500;
 }
-QPushButton:hover { background: #2e3440; border-color: #3f475a; }
-QPushButton:disabled { color: #5b6270; background: #20242b; border-color: #2a2e37; }
+QPushButton:hover { background: #222b38; border-color: #38445a; }
+QPushButton:disabled { color: #5b6373; background: #161a22; border-color: #1f2631; }
 QPushButton#primary {
-    background: #3b6fe0; border: 1px solid #4a7ce8; color: #fff; font-weight: 600;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #4f92ff, stop:1 #3d74e0);
+    border: 1px solid #6ba1ff; border-radius: 9px; color: #fff; font-weight: 600;
     padding: 9px 26px;
 }
-QPushButton#primary:hover { background: #4a7ce8; }
-QPushButton#primary:disabled { background: #2a3a56; border-color: #2f405e; color: #7d8ba3; }
+QPushButton#primary:hover { background: #6ba1ff; }
+QPushButton#primary:disabled { background: #1b2534; border-color: #232f42; color: #66718a; }
 QProgressBar {
-    background: #1e222a; border: 1px solid #2a2e37; border-radius: 6px;
+    background: #161b24; border: 1px solid #1f2631; border-radius: 6px;
     height: 10px; text-align: center; color: transparent;
 }
-QProgressBar::chunk { background: #3b6fe0; border-radius: 5px; }
-#status { color: #7d8592; font-size: 12px; }
+QProgressBar::chunk { background: #4f92ff; border-radius: 5px; }
+#status { color: #78829a; font-size: 12px; }
 #done { color: #4ade80; font-size: 12px; }
 #err { color: #f87171; font-size: 12px; }
 """

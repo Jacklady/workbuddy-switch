@@ -30,7 +30,7 @@ import winreg
 from ctypes import wintypes
 
 APP_NAME = "WorkBuddy Switch"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.1.0"
 
 HOME = os.path.expanduser("~")
 CONFIG_DIR = os.path.join(HOME, ".workbuddy")
